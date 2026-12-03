@@ -1,5 +1,5 @@
 name: money_study_manager
-description: Money and Study Manager - salary cycle money tracking plus BPSC study management in one app.
+description: Money and Study Manager - salary cycle money tracking plus study management in one app.
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   shared_preferences: ^2.2.2
-    url_launcher: ^6.2.5
+  url_launcher: ^6.2.5
 
 dev_dependencies:
   flutter_test:
