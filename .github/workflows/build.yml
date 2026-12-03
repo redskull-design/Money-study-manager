@@ -29,7 +29,8 @@ jobs:
           cp -r scaffold/android ./android
           cp -r scaffold/test ./test 2>/dev/null || true
           mkdir -p lib
-          for f in *.dart; do mv "$f" lib/main.dart; done
+          for f in *.dart; do [ -e "$f" ] && mv "$f" lib/main.dart; done
+          ls -la lib/
           flutter pub get
 
       - name: Build APK (test ke liye)
