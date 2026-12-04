@@ -31,6 +31,7 @@ jobs:
           for f in *.dart; do [ -e "$f" ] && mv "$f" lib/main.dart; done
           cp -r scaffold/android ./android
           sed -i 's/FlutterActivity/FlutterFragmentActivity/g' android/app/src/main/kotlin/com/redskulldesign/money_study_manager/MainActivity.kt || true
+          sed -i 's/android:label="money_study_manager"/android:label="Study and Money Manager"/' android/app/src/main/AndroidManifest.xml || true
           grep -q "USE_BIOMETRIC" android/app/src/main/AndroidManifest.xml || sed -i 's|<application|<uses-permission android:name="android.permission.USE_BIOMETRIC"/>\n    <application|' android/app/src/main/AndroidManifest.xml || true
           cp -r scaffold/test ./test 2>/dev/null || true
           # Use our own lib/main.dart and pubspec.yaml already in repo root
