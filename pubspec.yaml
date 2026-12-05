@@ -1,7 +1,8 @@
+
 name: money_study_manager
 description: Study and Money Manager - salary cycle money tracking plus exam study management in one app.
 publish_to: 'none'
-version: 1.2.0+3
+version: 1.2.2+5
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
