@@ -1,0 +1,32 @@
+name: money_study_manager
+description: Study and Money Manager - salary cycle money tracking plus exam study management in one app.
+publish_to: 'none'
+version: 1.2.2+5
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.5
+  local_auth: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "icon.png"
+  adaptive_icon_background: "#0A1628"
+  adaptive_icon_foreground: "icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
